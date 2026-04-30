@@ -1,0 +1,10 @@
+[
+  {
+    "type": "sqlite",
+    "path": "/home/ccbc-lab1-pc5/Documents/abrahamctk/library.db"
+  },
+  {
+    "type": "sqlite",
+    "path": "/home/ccbc-lab1-pc5/Documents/abrahamctk/contacts.db"
+  }
+]

@@ -1,0 +1,28 @@
+Data base
+collection of data Organization
+relationship betwwen different data types
+quary for complex retrieved
+data intergrity
+curent access by muktip;e user
+
+Relational db concepts
+Tables 
+- row
+-column field or attributr
+
+relationship
+    One-to-Many: One customer → many orders
+    Many-to-Many: Students ↔ Courses (through enrollment table)
+    One-to-One: User → Profile
+
+DBMS = database management system
+-MySQL
+- MS SQL
+-ORACLE - SERVER
+- SQLLITE (.DB)
+
+no dubplicate value
+
+
+FOREIGN KEY (book_id) REFERENCES books(id),
+FOREIGN KEY (member_id) REFERENCES members(id)
